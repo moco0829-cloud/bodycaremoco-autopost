@@ -1,61 +1,57 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "slot": "night",
-  "theme": "練習場で打ちすぎた夜と片側の偏り",
-  "caption": "今日、練習場で「あと1カゴだけ」と打ち込んでいませんか？\n\n土曜の練習、本当にお疲れさまでした⛳\n上達したい気持ちで打ち続けた日ほど、夜になって片側の腰や背中だけが張っていることがあります。\n\nゴルフのスイングは、いつも同じ方向へ身体をひねる動き。\n同じ動きを何百回もくり返すと、使う側の筋膜がこわばりやすくなり、左右の動きに差が出てくることがあります。\n終盤に当たりが薄くなったのは、技術だけでなく身体の偏りのサインかもしれません。\n\n今夜は、逆方向にゆっくり身体を動かしたり、お尻を伸ばしたりして、偏りをリセットしてあげてください。\nセルフチェックと夜のケア、次の練習で偏りをためないコツを画像にまとめましたので、あわせてご覧ください。\n\n強い痛みやしびれが続くときは、整形外科などの医療機関にご相談くださいね。\n\nBody Care mocoでは、メディセルで筋膜をやさしく吸い上げ、こわばりにしっかりアプローチします。練習の成果を活かせる、動ける身体に整えていきましょう。\nご予約・ご相談はDMへどうぞ📩\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #ゴルフケア",
+  "theme": "疲れた夜こそ伸ばしすぎない",
+  "caption": "ラウンドの夜、痛いくらい伸ばしていませんか？\n\n今日のラウンド、本当にお疲れさまでした。\n「後半に身体が回らなかった」「思うように振れなかった」\nそんな日ほど、帰ってから一気にストレッチしたくなりますよね。\n\nでも、たくさん歩いて振った夜の身体は、こわばりやすく、守りに入っている状態です。\n反動をつけたり、痛いほど伸ばしたりすると、かえって力みにつながることもあります。\n\nだからこそ、疲れた夜は「気持ちいい手前」でやさしく。\n温めて、呼吸をして、ゆっくり動かす。それだけでも、翌朝の身体が軽く感じる方も多いです。\n\n夜にできるやさしいリセット手順と、週明けに疲れを残さない工夫を、画像にまとめました。保存して、次のラウンドの夜にも使ってくださいね。\n\nセルフケアでは戻りやすい筋膜のこわばりには、Medicell（メディセル）でしっかりアプローチします。強く揉まないので、揉み返しが苦手な方も安心です。\n\n強い痛みやしびれ、腫れが続く場合は、整形外科などの医療機関にご相談ください。\n\n明日からの1週間も、動ける身体で。☀️\nご予約・ご相談はDMからお気軽にどうぞ📩\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #ゴルフケア",
   "cover": {
-    "lead": "練習場帰りのあなたへ",
-    "headline": "打ちすぎた夜、\n【片側】だけ\n張っていませんか？"
+    "lead": "ラウンドお疲れさまでした",
+    "headline": "疲れた夜こそ\n【伸ばしすぎ】\nに注意"
   },
   "slides": [
     {
-      "title": "打ちすぎサイン\n【セルフチェック】",
+      "title": "疲れた夜は\n【やさしく】が基本",
       "numbered": false,
       "items": [
-        "片側の腰や背中だけが張っている",
-        "振り向く動きが左右で違う",
-        "グリップした手や指がこわばっている",
-        "終盤、当たりが薄くなってきた",
-        "帰りの車で身体をひねると重い"
+        "たくさん歩いて振った身体はこわばりやすい",
+        "反動や痛いほどの伸ばしは力みにつながることも",
+        "「気持ちいい手前」で止めるのが目安",
+        "痛みやしびれ・腫れが続くなら医療機関へ"
       ]
     },
     {
-      "title": "夜の【偏りリセット】\n5ステップ",
+      "title": "夜の【やさしいリセット】",
       "numbered": true,
       "items": [
-        "クラブなしで、逆方向にゆっくり素振り",
-        "両手を胸の前で組み、左右のひねりを比べる",
-        "椅子に座り、片膝を抱えてお尻を伸ばす",
-        "ぬるめのお湯でしっかり温める",
-        "水や白湯でこまめに水分補給"
+        "湯船やシャワーで、まず身体を温める",
+        "深呼吸を5回、肩の力をストンと抜く",
+        "腕を前後にゆっくり大きく5回ずつ回す",
+        "仰向けで両膝を立て、左右にゆっくり倒す",
+        "どれも呼吸を止めず、20〜30秒を目安に"
       ]
     },
     {
-      "title": "次の練習で\n【偏りをためない】コツ",
+      "title": "週明けに\n【疲れを残さない】工夫",
       "numbered": false,
       "items": [
-        "打つ前に左右のひねりを確かめる",
-        "途中でこまめに休憩をはさむ",
-        "ときどき逆方向の素振りを入れる",
-        "球数より1球の質を大切にする",
-        "張りが続くなら早めにケアを"
+        "寝る前にコップ1杯の水分をとる",
+        "朝、起き上がる前に足首をゆっくり回す",
+        "月曜は座りっぱなしを避け、こまめに立つ",
+        "戻りやすいこわばりはメディセルでしっかりケア"
       ]
     }
   ],
   "closing": {
-    "lead": "練習の成果を身体で活かす",
-    "headline": "整えて、\n【次の一打】へ\nご相談はDMで"
+    "lead": "今日もよくがんばりました",
+    "headline": "お気軽に\n【DM】で\nご相談ください"
   },
-  "image_prompt": "Realistic watercolor illustration of a golf driving range and course at dusk after a long practice session. Long shadows stretch across the turf under the setting sun, the sky transitions from soft sunset orange to deep calm blue. On the left and right edges: a well-used golf bag leaning on a bench, a worn golf glove, a wire basket with a few remaining practice balls, slightly dirty golf shoes, and a distant 18th green pin flag silhouetted against the evening light. Motifs placed toward the corners and side edges, leaving the center bright, airy and mostly empty with pale bluish-white and blue-gray tones for overlaying text. Warm golden sunset light accents, clean, crisp, calm and focused mood, appealing to both men and women. No people, no faces, no body parts. No text, no letters, no numbers, no logos.",
+  "image_prompt": "Realistic watercolor painting of a golf course at dusk after a round. Warm low evening sunlight with long shadows stretching across the fairway, sky fading from soft sunset orange to deep blue at the top edges. An 18th green pin flag in the far distance on one side, a well-used golf bag with a worn glove resting on it and slightly muddy golf shoes placed at the lower left corner, a few trees and grass framing the left and right edges. Calm, composed, quietly reflective mood conveying a hard-fought day and tired body. Color palette of bluish white, blue-gray and navy with gentle warm sunset accents, clean and sophisticated, appealing to both men and women, not spa-like. Keep the center bright, pale, and mostly empty with generous negative space for Japanese headline text overlay; place motifs toward the corners and edges. No people, no faces, no body parts. No text, no letters, no numbers, no logos.",
   "palette": "night",
   "images": [
-    "posts/20261128-night-1.jpg",
-    "posts/20261128-night-2.jpg",
-    "posts/20261128-night-3.jpg",
-    "posts/20261128-night-4.jpg",
-    "posts/20261128-night-5.jpg"
+    "posts/20261129-night-1.jpg",
+    "posts/20261129-night-2.jpg",
+    "posts/20261129-night-3.jpg",
+    "posts/20261129-night-4.jpg",
+    "posts/20261129-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18144997564717490",
-  "fb_post_id": "1336197019582610_122124050625501764"
+  "published": false
 }
