@@ -892,5 +892,18 @@
       "posts/20261129-night-5.jpg"
     ],
     "failed": true
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "night",
+    "theme": "ゴルフ帰りの運転で固まる腰と首",
+    "images": [
+      "posts/20261130-night-1.jpg",
+      "posts/20261130-night-2.jpg",
+      "posts/20261130-night-3.jpg",
+      "posts/20261130-night-4.jpg",
+      "posts/20261130-night-5.jpg"
+    ],
+    "failed": true
   }
 ]
