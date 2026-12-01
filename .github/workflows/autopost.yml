@@ -113,6 +113,30 @@ jobs:
         with:
           ref: main
 
+      - name: Instagram のトークンが使えるか確認
+        # パスワード変更などでトークンが無効になっていると、画像を作って投稿時刻まで待ったあとで断られ、
+        # 画像生成代と待ち時間がむだになる（2026-11-29・30 に起きた）。作る前に確かめて、だめならすぐ止める
+        if: ${{ !inputs.dry_run }}
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.error, urllib.parse, urllib.request
+          token = os.environ["IG_ACCESS_TOKEN"].strip()
+          url = "https://graph.instagram.com/v23.0/me?" + urllib.parse.urlencode({"fields": "username", "access_token": token})
+          try:
+              with urllib.request.urlopen(url, timeout=60) as r:
+                  print(f"トークンは使えます（@{json.load(r).get('username')}）")
+          except urllib.error.HTTPError as e:
+              body = e.read().decode()[:500]
+              print("::error::Instagram のトークンが使えません。Meta for Developers でアクセストークンを作り直し、"
+                    "GitHub の Secrets の IG_ACCESS_TOKEN を更新してください（README の手順2・4）。" + body.replace("\n", " "))
+              sys.exit(1)
+          except (urllib.error.URLError, TimeoutError) as e:
+              # 通信の一時的な不調では止めない（トークンの良し悪しがわからないため、そのまま進める）
+              print(f"::warning::トークンの確認ができませんでした（{e}）。そのまま進めます")
+          PY
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
