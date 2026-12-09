@@ -1,60 +1,58 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "slot": "night",
-  "theme": "冬の硬い地面とダフリ、手首と肘の夜ケア",
-  "caption": "今日のラウンド、手にジーンと響く一打はありませんでしたか？\n\n冬のゴルフ場は、地面が冷えて硬くなりがちです。\nダフったときの衝撃が、手首から肘、前腕へと伝わり、夜になって「なんだか肘が重い」と感じる方も少なくありません。\n\nさらに寒さで手がかじかむと、無意識にグリップを強く握りがち。\nその力みが続くと、腕まわりの筋膜がこわばり、翌日まで疲れを持ち越してしまうことも。\n\n今夜は、強く揉まずにやさしく温めて、前腕をゆっくり伸ばすところから始めてみてください。\n次のラウンドに向けた「力まない工夫」も、画像にまとめました。保存して、ラウンドの前後に見返していただけたらうれしいです⛳\n\nなお、強い痛みや腫れ、しびれが続くときは、無理をせず整形外科などの医療機関にご相談くださいね。\n\nBody Care mocoでは、メディセルで皮膚と筋膜をやさしく吸い上げ、腕から肩・背中までのつながりをふまえてしっかりケアしています。\n「この重さ、いつものことだから」とあきらめず、気になることがあればDMでお気軽にどうぞ☀️\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #ゴルフケア",
+  "theme": "昼休憩後に崩れた日と固まった身体",
+  "caption": "「前半はよかったのに、休憩明けから急に崩れた…」そんな一日ではありませんでしたか？\n\n今日もラウンド、本当にお疲れさまでした。\n冬のゴルフは、お昼休憩のあとにリズムが崩れやすいもの。\nそれは技術や集中力だけでなく、身体のこわばりが関係しているかもしれません。\n\n椅子に座って過ごす休憩中は、股関節の前側や腰まわりが縮んだまま。\nさらに冬の冷えで、筋膜もこわばりやすくなります。\n朝と同じつもりでスイングしても、身体がついてこない。\nそのギャップが、後半の出だしのミスにつながることもあるんです。\n\n今夜は、まずしっかり温めて、縮んだところをゆっくり伸ばしてあげてくださいね。\n次のラウンドで試せるひと工夫も、画像にまとめました。あわせてご覧ください⛳\n\nなお、強い痛みやしびれ、腫れが続くときは、整形外科など医療機関へご相談ください。\n\n「毎回後半に崩れる」「腰や脚の重さがずっと抜けない」という方は、メディセルで筋膜からしっかりケアしてみませんか。\n動ける身体を取り戻すお手伝いをいたします。\nご予約・ご相談はDMからお気軽にどうぞ📩\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #ゴルフケア",
   "cover": {
-    "lead": "冬ラウンドのあとに",
-    "headline": "その衝撃、\n【肘】に残って\nいませんか？"
+    "lead": "冬のラウンド、お疲れさまでした",
+    "headline": "後半の出だし、\n【崩れ】ません\nでしたか？"
   },
   "slides": [
     {
-      "title": "冬のラウンド後\nこんな【サイン】ありませんか",
+      "title": "休憩明け、こんな\n【変化】ありませんでした？",
       "numbered": false,
       "items": [
-        "ダフった瞬間、手にジーンと響いた",
-        "夜になって肘のまわりが重だるい",
-        "ペットボトルのふたを開けると違和感",
-        "寒くてグリップを強く握り続けていた",
-        "手首を回すと動きがかたく感じる"
+        "後半1番からトップやダフリが続いた",
+        "座ったあと、腰や膝が重く感じた",
+        "切り返しで身体が回りにくかった",
+        "歩き出しの一歩目が重かった",
+        "冷えて肩がすくんだままだった"
       ]
     },
     {
-      "title": "今夜の【手首・肘】ケア",
+      "title": "崩れた原因は\n【身体のこわばり】かも",
+      "numbered": false,
+      "items": [
+        "座りっぱなしで股関節の前側が縮んだまま",
+        "冬の冷えで筋膜がこわばりやすくなる",
+        "休憩で身体が休むモードに切り替わる",
+        "朝の感覚のまま振ると身体とズレが出る"
+      ]
+    },
+    {
+      "title": "今夜と次回の\n【ひと工夫】",
       "numbered": true,
       "items": [
-        "手首から肘を蒸しタオルでじんわり温める",
-        "手のひらを上に、指先を下へ軽く引いて伸ばす",
-        "手の甲側も同じように、ゆっくり伸ばす",
-        "肩を大きく回して、腕全体のめぐりを促す",
-        "痛むところは強く揉まず、やさしく扱う"
-      ]
-    },
-    {
-      "title": "次のラウンドで\n【力まない】ために",
-      "numbered": false,
-      "items": [
-        "手袋やカイロで、手を冷やさない",
-        "グリップは包み込むようなやさしい力で",
-        "朝イチは軽い素振りで腕を温めてから",
-        "打ちすぎず、片腕に負担をためない",
-        "腫れや強い痛みが続くときは医療機関へ"
+        "今夜は湯船でじんわり身体を温める",
+        "太もも前と股関節前をゆっくり伸ばす",
+        "深い呼吸で背中を丸めて、ゆるめる",
+        "次回は休憩後に少し歩いてから打席へ",
+        "スタート前に腰と肩をゆっくり回しておく"
       ]
     }
   ],
   "closing": {
-    "lead": "その重さ、あきらめないで",
-    "headline": "お気軽に\n【DM】で\nご相談ください"
+    "lead": "その崩れ、あきらめないで",
+    "headline": "こわばりの\nこと、気軽に\n【ご相談】を"
   },
-  "image_prompt": "Realistic watercolor illustration of a golf course at dusk after a winter round. Long shadows stretching across the frosty fairway under the low setting sun, sky gradating from warm sunset orange near the horizon to deep calm blue. In the lower corners: a well-used leather golf glove resting on a worn golf bag, a few scuffed golf balls and a divot mark on hard cold ground, a distant 18th green pin flag on the right edge. Bare winter trees and dry grass framing the left and right edges. Color palette of bluish white, blue-gray and navy with soft warm sunset light accents, clean, crisp, calm and focused mood, appealing to both men and women. The center of the image is bright, pale and mostly empty with generous negative space for overlaying a headline. No people, no faces, no body parts, no hands. No text, no letters, no numbers, no logos.",
+  "image_prompt": "Realistic watercolor illustration of a golf course at dusk after a round. Warm setting sun casting long shadows across the fairway, sky fading from soft sunset orange to deep blue. An 18th green pin flag in the distance on one side, a well-used golf bag with a worn glove and dusty golf shoes resting near the lower corner, a wooden bench suggesting a break. Calm, composed, slightly tired but reflective mood. Color palette of bluish white, blue-gray and navy with gentle warm sunset light. Clean, crisp design appealing to both men and women. Keep the center bright, pale and mostly empty with generous negative space for overlaying a headline; place sky, trees, light and objects toward the corners and left and right edges. No people, no faces, no body parts. No text, no letters, no numbers, no logos.",
   "palette": "night",
   "images": [
-    "posts/20261208-night-1.jpg",
-    "posts/20261208-night-2.jpg",
-    "posts/20261208-night-3.jpg",
-    "posts/20261208-night-4.jpg",
-    "posts/20261208-night-5.jpg"
+    "posts/20261209-night-1.jpg",
+    "posts/20261209-night-2.jpg",
+    "posts/20261209-night-3.jpg",
+    "posts/20261209-night-4.jpg",
+    "posts/20261209-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18140691004572626"
+  "published": false
 }
