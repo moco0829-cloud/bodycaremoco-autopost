@@ -1,59 +1,56 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-16",
   "slot": "night",
-  "theme": "昼休憩後に崩れた日と固まった身体",
-  "caption": "「前半はよかったのに、休憩明けから急に崩れた…」そんな一日ではありませんでしたか？\n\n今日もラウンド、本当にお疲れさまでした。\n冬のゴルフは、お昼休憩のあとにリズムが崩れやすいもの。\nそれは技術や集中力だけでなく、身体のこわばりが関係しているかもしれません。\n\n椅子に座って過ごす休憩中は、股関節の前側や腰まわりが縮んだまま。\nさらに冬の冷えで、筋膜もこわばりやすくなります。\n朝と同じつもりでスイングしても、身体がついてこない。\nそのギャップが、後半の出だしのミスにつながることもあるんです。\n\n今夜は、まずしっかり温めて、縮んだところをゆっくり伸ばしてあげてくださいね。\n次のラウンドで試せるひと工夫も、画像にまとめました。あわせてご覧ください⛳\n\nなお、強い痛みやしびれ、腫れが続くときは、整形外科など医療機関へご相談ください。\n\n「毎回後半に崩れる」「腰や脚の重さがずっと抜けない」という方は、メディセルで筋膜からしっかりケアしてみませんか。\n動ける身体を取り戻すお手伝いをいたします。\nご予約・ご相談はDMからお気軽にどうぞ📩\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #ゴルフケア",
+  "theme": "3パットが増えた夜と前かがみの背中",
+  "caption": "今日のラウンド、ショットは良かったのに3パットが続いた…そんな夜はありませんか？\n\nグリーン上では、前かがみの構えで何度も止まり、ラインを読むためにかがみ込みます。\n18ホール分のパッティングが重なると、首の後ろや背中、腰まわりの筋膜がじわじわとこわばりやすくなります。\n\n後半に「タッチが合わない」「肩に力が入る」と感じたら、それは技術だけでなく、身体が固まってきたサインかもしれません。\n\n今夜は、前かがみをリセットするやさしいセルフケアを画像にまとめました。反動をつけず、気持ちよく感じる範囲で行ってくださいね。\n強い痛みやしびれが続くときは、整形外科などの医療機関へご相談ください。\n\nBody Care mocoでは、メディセルで背中や腰の筋膜にしっかりアプローチし、構えやすい身体づくりをお手伝いしています。\n悔しさも今日のがんばりの証です。次のラウンドを、もっと楽に、もっと楽しく⛳\n\nご予約・ご相談はDMからお気軽にどうぞ📩\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #ゴルフケア",
   "cover": {
-    "lead": "冬のラウンド、お疲れさまでした",
-    "headline": "後半の出だし、\n【崩れ】ません\nでしたか？"
+    "lead": "ラウンドを振り返る夜に",
+    "headline": "3パットの原因、\n【前かがみ】の\nこわばりかも"
   },
   "slides": [
     {
-      "title": "休憩明け、こんな\n【変化】ありませんでした？",
+      "title": "パッティングで\n【固まりやすい】ところ",
       "numbered": false,
       "items": [
-        "後半1番からトップやダフリが続いた",
-        "座ったあと、腰や膝が重く感じた",
-        "切り返しで身体が回りにくかった",
-        "歩き出しの一歩目が重かった",
-        "冷えて肩がすくんだままだった"
+        "前かがみが続き、首の後ろがこわばりやすい",
+        "背中が丸まり、肩甲骨まわりが動きにくくなる",
+        "上体を支え続けて、腰まわりが重くなりやすい",
+        "構えの静止で、太もも裏やふくらはぎがはりやすい"
       ]
     },
     {
-      "title": "崩れた原因は\n【身体のこわばり】かも",
-      "numbered": false,
-      "items": [
-        "座りっぱなしで股関節の前側が縮んだまま",
-        "冬の冷えで筋膜がこわばりやすくなる",
-        "休憩で身体が休むモードに切り替わる",
-        "朝の感覚のまま振ると身体とズレが出る"
-      ]
-    },
-    {
-      "title": "今夜と次回の\n【ひと工夫】",
+      "title": "前かがみをリセット\n【夜の3ステップ】",
       "numbered": true,
       "items": [
-        "今夜は湯船でじんわり身体を温める",
-        "太もも前と股関節前をゆっくり伸ばす",
-        "深い呼吸で背中を丸めて、ゆるめる",
-        "次回は休憩後に少し歩いてから打席へ",
-        "スタート前に腰と肩をゆっくり回しておく"
+        "椅子に座り、胸をゆっくり開いて深呼吸を3回",
+        "両手を後ろで組み、肩甲骨を寄せて5秒キープ",
+        "膝を軽く曲げ、反動をつけずに太もも裏を伸ばす",
+        "痛みが出たら無理をせず、その日は休む"
+      ]
+    },
+    {
+      "title": "ストロークが\n【ぶれにくい身体】へ",
+      "numbered": false,
+      "items": [
+        "背中が整うと、構えで肩の力みが抜けやすい",
+        "首が楽だと、ラインを見る姿勢が安定しやすい",
+        "メディセルで背中や腰の筋膜にしっかりアプローチ",
+        "強い痛みやしびれが続くときは医療機関へ相談を"
       ]
     }
   ],
   "closing": {
-    "lead": "その崩れ、あきらめないで",
-    "headline": "こわばりの\nこと、気軽に\n【ご相談】を"
+    "lead": "パットも身体も、もっと楽に",
+    "headline": "お気軽に\n【ご相談】\nください"
   },
-  "image_prompt": "Realistic watercolor illustration of a golf course at dusk after a round. Warm setting sun casting long shadows across the fairway, sky fading from soft sunset orange to deep blue. An 18th green pin flag in the distance on one side, a well-used golf bag with a worn glove and dusty golf shoes resting near the lower corner, a wooden bench suggesting a break. Calm, composed, slightly tired but reflective mood. Color palette of bluish white, blue-gray and navy with gentle warm sunset light. Clean, crisp design appealing to both men and women. Keep the center bright, pale and mostly empty with generous negative space for overlaying a headline; place sky, trees, light and objects toward the corners and left and right edges. No people, no faces, no body parts. No text, no letters, no numbers, no logos.",
+  "image_prompt": "Realistic watercolor illustration of a golf course at dusk after a round. A quiet 18th putting green with a pin flag gently lit by warm low sunset light, long shadows stretching across the smooth green, a well-used putter and a worn golf glove resting at the edge of the green, a golf bag in the lower corner. Sky fading from soft sunset orange to deep calm blue. Bluish white, blue-gray and navy tones with touches of warm evening sunlight. Clean, crisp, calm and composed mood that reflects on today's play and the body's fatigue, appealing to both men and women. Motifs placed at the corners and left and right edges; the center is bright, pale and open with plenty of empty space for overlaying a headline later. No people, no faces, no body parts. No text, no letters, no numbers, no logos.",
   "palette": "night",
   "images": [
-    "posts/20261209-night-1.jpg",
-    "posts/20261209-night-2.jpg",
-    "posts/20261209-night-3.jpg",
-    "posts/20261209-night-4.jpg",
-    "posts/20261209-night-5.jpg"
+    "posts/20261216-night-1.jpg",
+    "posts/20261216-night-2.jpg",
+    "posts/20261216-night-3.jpg",
+    "posts/20261216-night-4.jpg",
+    "posts/20261216-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18119983508032960"
+  "published": false
 }
