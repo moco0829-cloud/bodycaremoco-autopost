@@ -1,60 +1,57 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "slot": "night",
-  "theme": "ラウンド後に寝つけない夜とこわばり",
-  "caption": "身体はくたくたなのに、なぜか眠れない。そんなゴルフの夜はありませんか？\n\n今夜はクリスマスイブ。年末のラウンドを楽しんだ方も多いと思います。\n\n一日中スイングと歩行で使った身体は、帰宅してもスイッチが入ったまま。肩や首、背中に力が残っていると、布団に入っても身体がなかなか休まらないことがあります。\n\n筋膜がこわばると、めぐりも滞りがち。その重だるさが、翌日に疲れを持ち越すきっかけになることも。\n眠る前の整え方と、翌日に残さない工夫を画像にまとめました。今夜からぜひ試してみてください⛳\n\nメディセルは、強く揉まずに皮膚と筋膜をやさしく吸い上げて、こわばりにしっかりアプローチします。施術のあと「身体が軽く感じる」とおっしゃる方も多いです。\n※眠れない日が続く場合や、強い痛みがある場合は医療機関にご相談くださいね。\n\n今年がんばった身体を、軽くして新しい年へ。\nご予約・ご相談はDMからお気軽にどうぞ📩\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #ゴルフケア",
+  "theme": "体重移動しにくい日と内もものこわばり",
+  "caption": "「今日は体重移動がうまくいかなかった…」そんな夜を過ごしていませんか？\n\nクリスマスの夜、ラウンドを終えて今日のプレーを振り返っている方へ。\n\n右に流れる感じがした。\n左足に乗り切れず、フィニッシュが窮屈だった。\n思ったより飛距離が出なかった。\n\nその原因は、スイングの技術だけでなく「内もも」のこわばりにあるかもしれません。\n内ももは、下半身を安定させて体重移動を支える大切な場所。\n寒さや歩き疲れで筋膜がこわばると、脚の付け根が動きにくくなり、スイングの土台がぶれやすくなります。\n\n今夜のセルフケアと、翌日に疲れを残さない工夫を画像にまとめました。あわせてご覧ください。\n\n※強い痛みや腫れが続くときは、整形外科などの医療機関にご相談ください。\n\nBody Care mocoでは、メディセルで筋膜をやさしく吸い上げ、こわばりにしっかりアプローチします。\n強く揉まないので、揉み返しが苦手な方も安心です。\n\n今年1年がんばった身体を、来年も気持ちよく動ける身体に整えましょう⛳\nご予約・ご相談はDMからお気軽にどうぞ📩\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #ゴルフケア",
   "cover": {
-    "lead": "クリスマスイブの夜に",
-    "headline": "疲れたのに\n【眠れない】\nゴルフの夜"
+    "lead": "クリスマスの夜に振り返り",
+    "headline": "その【体重移動】、\n内ももの\nこわばりかも"
   },
   "slides": [
     {
-      "title": "寝つけない夜の\n【身体のサイン】",
+      "title": "体重移動しにくい日の\n【サイン】",
       "numbered": false,
       "items": [
-        "布団に入っても肩に力が入ったまま",
-        "脚がだるく、置き場所に困る感じがする",
-        "首や背中が板のように張っている",
-        "呼吸が浅く、胸のあたりがつかえる",
-        "今日のミスが頭の中でくり返される"
+        "スイング中、右に流れる感覚があった",
+        "左足に乗り切れずフィニッシュが窮屈",
+        "後半、脚の付け根が重く感じた",
+        "あぐらや開脚がいつもより窮屈"
       ]
     },
     {
-      "title": "眠る前の【整え方】",
+      "title": "今夜の【内もも】ケア",
       "numbered": true,
       "items": [
-        "ぬるめのお湯にゆっくり浸かる",
-        "寝る前はスマホの画面から目を離す",
-        "仰向けで、長く息を吐くことを数回",
-        "ふくらはぎを両手でやさしくさする",
-        "今日の良かったショットを1つ思い出す"
+        "湯船につかり、下半身をしっかり温める",
+        "手のひらで内ももをやさしくさする",
+        "座って足裏を合わせ、膝をゆっくり開く",
+        "反動はつけず、深い呼吸で30秒ほど",
+        "痛みが出る手前でやめ、無理はしない"
       ]
     },
     {
-      "title": "疲れを\n【翌日に残さない】",
+      "title": "翌日に疲れを残さない\n【ひと工夫】",
       "numbered": false,
       "items": [
-        "ラウンド中から水分をこまめにとる",
-        "帰宅後は軽く歩いて脚のめぐりを促す",
-        "強く揉まず、やさしく触れてほぐす",
-        "こわばりが続くなら筋膜から整える",
-        "眠れない日が続くときは医療機関へ相談"
+        "寝る前にコップ1杯の水分補給を",
+        "脚を組まず、両足で座る",
+        "翌朝は大股でゆっくり歩いて確認",
+        "続く張りは早めにプロのケアへ"
       ]
     }
   ],
   "closing": {
-    "lead": "1年がんばった身体へ",
-    "headline": "ご相談は\n【DM】で\nお気軽に"
+    "lead": "今年の疲れ、あきらめないで",
+    "headline": "お気軽に\n【ご相談】\nください"
   },
-  "image_prompt": "Realistic watercolor illustration of a golf course at dusk after a round, viewed calmly. Long shadows stretching across the fairway in the warm setting sun, sky gradually shifting from soft sunset glow to deep calm blue with the first evening star. An 18th green pin flag silhouetted at the far edge, a well-used golf bag, a worn glove and slightly muddy golf shoes resting near the lower corner. Subtle winter atmosphere, quiet and composed, evoking the day's effort, tired body and reflection before a restful night. Color palette of bluish white, blue-gray and navy with warm accents of golden sunset light. Clean, crisp, gender-neutral design, not spa-like, no candles or flowers. Motifs placed toward the corners and left and right edges, leaving the center bright, pale and open with plenty of empty space for a Japanese headline overlay. No people, no faces, no body parts. No text, no letters, no numbers, no logos.",
+  "image_prompt": "Realistic watercolor style illustration of a golf course at dusk after a round. Warm setting sun casting long shadows across the 18th green, sky transitioning from soft sunset orange to deep blue. A well-used golf bag, a worn golf glove, and slightly muddy golf shoes resting near the edge of the frame, with a pin flag in the far corner. Calm, composed, refined mood evoking a day of effort, tired body, and reflecting on today's play. Color palette of bluish white to blue-gray with accents of warm evening sunlight, clean and appealing to both men and women. The center of the image is bright, pale, and mostly empty with generous negative space for Japanese headline text overlay; motifs such as sky, grass, light, and golf gear are placed in the corners and along the left and right edges. No people, no faces, no body parts. No text, no letters, no numbers, no logos.",
   "palette": "night",
   "images": [
-    "posts/20261224-night-1.jpg",
-    "posts/20261224-night-2.jpg",
-    "posts/20261224-night-3.jpg",
-    "posts/20261224-night-4.jpg",
-    "posts/20261224-night-5.jpg"
+    "posts/20261225-night-1.jpg",
+    "posts/20261225-night-2.jpg",
+    "posts/20261225-night-3.jpg",
+    "posts/20261225-night-4.jpg",
+    "posts/20261225-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18109429763552325"
+  "published": false
 }
