@@ -1,58 +1,59 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "slot": "night",
-  "theme": "クラブの手入れと身体のメンテナンス",
-  "caption": "クラブはピカピカに磨いたのに、身体はそのままになっていませんか？\n\n年末の日曜の夜。\n打ち納めを終えて、溝の土を落としたり、グリップを拭いたり、道具を片づけている方も多いと思います。\n\nクラブは、汚れをためずにこまめに手入れすると、いい状態を保ちやすくなりますよね。\n身体も同じです。\n\n1年分のスイング、歩いた距離、寒さの中での踏ん張り。\n筋膜のこわばりは、少しずつ積み重なっていきます。\n「休めば戻るはず」と思っていても、同じところばかり張る、回りにくい…という感覚が続くなら、身体からのサインかもしれません。\n\n今夜できるお手入れと、プロに任せたいサインを画像にまとめました。\nあわせてご覧ください。\n\nBody Care mocoでは、メディセルで皮膚と筋膜をやさしく吸い上げ、強く揉まずに、こわばりにしっかりアプローチします。\n来年も気持ちよくスイングできる身体で、コースに立ちましょう⛳\n\nご予約・ご相談は、お気軽にDMへどうぞ📩\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #ゴルフケア",
+  "theme": "大掃除で酷使した腰と肩の夜ケア",
+  "caption": "大掃除のあと、腰や肩がずっしり重くなっていませんか？\n\n年末のこの時期、窓ふきや床掃除、重い荷物の片づけなど、ふだん使わない動きが続きますよね。\n中腰や腕を上げたままの姿勢が長く続くと、筋膜がこわばりやすく、夜になって疲れがどっと出てくることがあります。\n\n今夜はがんばった身体をしっかりねぎらって、明日に疲れを残さない工夫を。\n今日の動きの振り返りと、寝る前にできるケアを画像にまとめました。画像もあわせてご覧ください。\n\n⛳ゴルフをする方へ\n掃除の中腰は、アドレスの前傾姿勢とよく似ています。腰まわりがこわばったままだと、お正月の初打ちでスムーズに回りにくくなることも。新年のラウンドを気持ちよく迎えるためにも、今のうちに整えておきましょう。\n\nなお、強い痛みやしびれが続く場合は、無理をせず整形外科などの医療機関にご相談くださいね。\n\nBody Care mocoでは、メディセルで筋膜にやさしくアプローチし、動ける身体へ整えるお手伝いをしています。\n1年間本当におつかれさまでした☀️\nご予約・ご相談はDMからどうぞ。\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #腰痛",
   "cover": {
-    "lead": "年末、道具を片づける夜に",
-    "headline": "クラブの次は\n【身体】の\nお手入れを"
+    "lead": "大掃除、おつかれさまでした",
+    "headline": "その【腰と肩】、\n今夜のうちに\nケアしませんか？"
   },
   "slides": [
     {
-      "title": "クラブと身体\n【手入れ】の考え方は同じ",
+      "title": "今日、こんな動きを\n【していませんか？】",
       "numbered": false,
       "items": [
-        "汚れも疲れも、ためる前に落とす",
-        "使った日のうちに、軽くケアする",
-        "片側だけの消耗や偏りに気づく",
-        "ときどきプロに点検してもらう"
+        "中腰で床や窓を長く拭き続けた",
+        "高い所の掃除で腕を上げ続けた",
+        "重い荷物やゴミ袋を何度も運んだ",
+        "しゃがむ・立つを何度もくり返した",
+        "片方の手ばかりで拭き掃除をした"
       ]
     },
     {
-      "title": "今夜できる\n【5分のお手入れ】",
+      "title": "寝る前にできる\n【やさしい夜ケア】",
       "numbered": true,
       "items": [
-        "ぬるめのお湯で、身体をしっかり温める",
-        "手のひらと前腕を、やさしくさする",
-        "脇の下から胸を、手のひらでゆっくりなでる",
-        "ふくらはぎを、下から上へさすり上げる",
-        "スマホを置いて、いつもより早めに休む"
+        "ぬるめのお湯でゆっくり身体を温める",
+        "両手を腰に添え、ゆっくり数回反らす",
+        "肩をすくめてストンと脱力を5回",
+        "伸ばしすぎず、気持ちいい範囲でとめる",
+        "コップ1杯の水を飲んでから眠る"
       ]
     },
     {
-      "title": "【プロに任せたい】\nサイン",
+      "title": "明日に疲れを\n【残さない工夫】",
       "numbered": false,
       "items": [
-        "休んでも、重さやだるさが抜けない",
-        "毎回、同じ場所ばかり張ってくる",
-        "スイングで、身体が回りにくい",
-        "強い痛み・しびれ・腫れは医療機関へ"
+        "一気にやらず、こまめに休憩をはさむ",
+        "低い所は中腰より片膝をついて作業",
+        "拭き掃除は左右の手を入れ替えて",
+        "中腰はアドレスと同じ姿勢。初打ち前に整える",
+        "痛みやしびれが続くときは医療機関へ"
       ]
     }
   ],
   "closing": {
-    "lead": "来年も軽い身体でコースへ",
-    "headline": "身体の点検も\n【DM】で\nご相談ください"
+    "lead": "1年分の疲れ、あきらめないで",
+    "headline": "お気軽に\n【DMで】\nご相談ください"
   },
-  "image_prompt": "Realistic watercolor illustration of a golf course at dusk after a round. Sky fading from warm sunset orange near the horizon to deep calm blue above. Long shadows stretching across the fairway in the low evening sunlight. In the lower left corner, a well-used golf bag with freshly cleaned irons, a folded towel and a worn golf glove resting beside it; in the right edge, a distant 18th green pin flag and soft silhouettes of trees. The mood is calm, reflective and refined, evoking the end of a hard-fought day and caring for tools and body. Color palette of bluish white, blue-gray and navy with gentle warm sunset accents, clean and gender-neutral design. Keep the center bright, pale and mostly empty with generous negative space for overlaying a headline later; place motifs toward the corners and edges. No people, no faces, no body parts. No text, no letters, no numbers, no logos.",
+  "image_prompt": "A calm, realistic watercolor illustration of a golf course at dusk after a long day. The sky transitions from soft sunset orange near the horizon to deep blue above. Long shadows stretch across the fairway in the warm evening light. In the lower left corner, a well-used golf bag leans against a wooden bench with a folded golf glove resting on it; in the lower right corner, a distant 18th green with a pin flag and a few winter trees silhouetted at the edge. The overall palette is bluish white to blue-gray with gentle warm sunset accents, clean, crisp and refined, appealing to both men and women, with a quiet, reflective mood of a hard-working day coming to an end. The center of the image is bright, pale and mostly empty with generous negative space for overlaying a headline later; all motifs are placed toward the corners and left and right edges. No people, no faces, no body parts. No text, no letters, no numbers, no logos, no watermarks.",
   "palette": "night",
   "images": [
-    "posts/20261227-night-1.jpg",
-    "posts/20261227-night-2.jpg",
-    "posts/20261227-night-3.jpg",
-    "posts/20261227-night-4.jpg",
-    "posts/20261227-night-5.jpg"
+    "posts/20261228-night-1.jpg",
+    "posts/20261228-night-2.jpg",
+    "posts/20261228-night-3.jpg",
+    "posts/20261228-night-4.jpg",
+    "posts/20261228-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "17928150273530230"
+  "published": false
 }
