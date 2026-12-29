@@ -1,60 +1,59 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "slot": "night",
-  "theme": "大掃除で酷使した腰と肩の夜ケア",
-  "caption": "大掃除のあと、腰や肩がずっしり重くなっていませんか？\n\n年末のこの時期、窓ふきや床掃除、重い荷物の片づけなど、ふだん使わない動きが続きますよね。\n中腰や腕を上げたままの姿勢が長く続くと、筋膜がこわばりやすく、夜になって疲れがどっと出てくることがあります。\n\n今夜はがんばった身体をしっかりねぎらって、明日に疲れを残さない工夫を。\n今日の動きの振り返りと、寝る前にできるケアを画像にまとめました。画像もあわせてご覧ください。\n\n⛳ゴルフをする方へ\n掃除の中腰は、アドレスの前傾姿勢とよく似ています。腰まわりがこわばったままだと、お正月の初打ちでスムーズに回りにくくなることも。新年のラウンドを気持ちよく迎えるためにも、今のうちに整えておきましょう。\n\nなお、強い痛みやしびれが続く場合は、無理をせず整形外科などの医療機関にご相談くださいね。\n\nBody Care mocoでは、メディセルで筋膜にやさしくアプローチし、動ける身体へ整えるお手伝いをしています。\n1年間本当におつかれさまでした☀️\nご予約・ご相談はDMからどうぞ。\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #腰痛",
+  "theme": "帰省の長時間移動で固まる腰と脚",
+  "caption": "長い移動を終えた夜、立ち上がった瞬間に腰が伸びにくくありませんか？\n\n年末の帰省や旅行で、車や電車、飛行機に何時間も座りっぱなし。\n同じ姿勢が続くと、お尻や太もも裏、ふくらはぎの筋膜がこわばり、めぐりも滞りがちです。\n「足がパンパン」「腰が重い」「翌朝までだるい」と感じるのは、がんばって移動した身体からのサインかもしれません。\n\n移動中は1時間に1度立つ、座ったまま足首を回すなど、小さな工夫で身体はずいぶん違って感じられます。\n着いた夜は、ぬるめのお湯で温まり、強く伸ばしすぎずにやさしく整えてあげてください。\n今日からできるポイントを画像にまとめたので、あわせてご覧ください。\n\nゴルフをされる方は、年明けの初打ち前に、移動で固まった腰や脚をしっかりケアしておくと安心です⛳\n強い痛みやしびれ、腫れが続くときは、整形外科などの医療機関へご相談くださいね。\n\n1年間、本当におつかれさまでした。\nご予約・ご相談はDMからお気軽にどうぞ📩\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #むくみ",
   "cover": {
-    "lead": "大掃除、おつかれさまでした",
-    "headline": "その【腰と肩】、\n今夜のうちに\nケアしませんか？"
+    "lead": "帰省・移動おつかれさまです",
+    "headline": "長い移動で\n【固まった身体】\nそのままに？"
   },
   "slides": [
     {
-      "title": "今日、こんな動きを\n【していませんか？】",
+      "title": "長時間移動のあと\n【こんなサイン】ありませんか",
       "numbered": false,
       "items": [
-        "中腰で床や窓を長く拭き続けた",
-        "高い所の掃除で腕を上げ続けた",
-        "重い荷物やゴミ袋を何度も運んだ",
-        "しゃがむ・立つを何度もくり返した",
-        "片方の手ばかりで拭き掃除をした"
+        "立ち上がるとき、腰がすっと伸びにくい",
+        "足首やふくらはぎがむくんで重い",
+        "お尻が冷えて、こわばっている",
+        "首と肩が前に固まったように感じる",
+        "翌朝まで身体のだるさが残る"
       ]
     },
     {
-      "title": "寝る前にできる\n【やさしい夜ケア】",
+      "title": "移動中にできる\n【小さな工夫】",
       "numbered": true,
       "items": [
-        "ぬるめのお湯でゆっくり身体を温める",
-        "両手を腰に添え、ゆっくり数回反らす",
-        "肩をすくめてストンと脱力を5回",
-        "伸ばしすぎず、気持ちいい範囲でとめる",
-        "コップ1杯の水を飲んでから眠る"
+        "1時間に1度は立ち、休憩で少し歩く",
+        "座ったまま足首回しとかかと上げ",
+        "深く座り、骨盤を立てて背中を預ける",
+        "こまめに水分をとる",
+        "首は急に回さず、ゆっくり動かす"
       ]
     },
     {
-      "title": "明日に疲れを\n【残さない工夫】",
+      "title": "着いた夜の\n【ひと工夫】",
       "numbered": false,
       "items": [
-        "一気にやらず、こまめに休憩をはさむ",
-        "低い所は中腰より片膝をついて作業",
-        "拭き掃除は左右の手を入れ替えて",
-        "中腰はアドレスと同じ姿勢。初打ち前に整える",
-        "痛みやしびれが続くときは医療機関へ"
+        "ぬるめのお湯でゆっくり温まる",
+        "ふくらはぎを下から上へやさしくさする",
+        "疲れた夜は強く伸ばしすぎない",
+        "いつもより早めに休む",
+        "しびれや腫れが続くときは医療機関へ"
       ]
     }
   ],
   "closing": {
-    "lead": "1年分の疲れ、あきらめないで",
-    "headline": "お気軽に\n【DMで】\nご相談ください"
+    "lead": "1年間おつかれさまでした",
+    "headline": "初打ちに向けて\n【ご相談】\nお待ちしてます"
   },
-  "image_prompt": "A calm, realistic watercolor illustration of a golf course at dusk after a long day. The sky transitions from soft sunset orange near the horizon to deep blue above. Long shadows stretch across the fairway in the warm evening light. In the lower left corner, a well-used golf bag leans against a wooden bench with a folded golf glove resting on it; in the lower right corner, a distant 18th green with a pin flag and a few winter trees silhouetted at the edge. The overall palette is bluish white to blue-gray with gentle warm sunset accents, clean, crisp and refined, appealing to both men and women, with a quiet, reflective mood of a hard-working day coming to an end. The center of the image is bright, pale and mostly empty with generous negative space for overlaying a headline later; all motifs are placed toward the corners and left and right edges. No people, no faces, no body parts. No text, no letters, no numbers, no logos, no watermarks.",
+  "image_prompt": "Realistic watercolor illustration of a golf course at dusk after a round, long shadows stretching across the fairway in the warm setting sun, sky fading from soft sunset orange into deep calm blue, an 18th green pin flag in the distance, a well-used golf bag and a small travel duffel bag resting together near the edge, a worn golf glove, evoking a long day of travel and play coming to an end, calm and composed mood. Palette of bluish white and blue-gray with gentle warm sunset light accents, clean and sophisticated design appealing to both men and women. Keep the center bright, pale, and mostly empty for overlaying a headline; place sky, trees, grass, light, and objects toward the corners and left and right edges. No people, no faces, no body parts. No text, no letters, no numbers, no logos.",
   "palette": "night",
   "images": [
-    "posts/20261228-night-1.jpg",
-    "posts/20261228-night-2.jpg",
-    "posts/20261228-night-3.jpg",
-    "posts/20261228-night-4.jpg",
-    "posts/20261228-night-5.jpg"
+    "posts/20261229-night-1.jpg",
+    "posts/20261229-night-2.jpg",
+    "posts/20261229-night-3.jpg",
+    "posts/20261229-night-4.jpg",
+    "posts/20261229-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "17876998884647148"
+  "published": false
 }
