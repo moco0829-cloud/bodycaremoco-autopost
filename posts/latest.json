@@ -1,60 +1,58 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "slot": "night",
-  "theme": "帰省の長時間移動で固まる腰と脚",
-  "caption": "長い移動を終えた夜、立ち上がった瞬間に腰が伸びにくくありませんか？\n\n年末の帰省や旅行で、車や電車、飛行機に何時間も座りっぱなし。\n同じ姿勢が続くと、お尻や太もも裏、ふくらはぎの筋膜がこわばり、めぐりも滞りがちです。\n「足がパンパン」「腰が重い」「翌朝までだるい」と感じるのは、がんばって移動した身体からのサインかもしれません。\n\n移動中は1時間に1度立つ、座ったまま足首を回すなど、小さな工夫で身体はずいぶん違って感じられます。\n着いた夜は、ぬるめのお湯で温まり、強く伸ばしすぎずにやさしく整えてあげてください。\n今日からできるポイントを画像にまとめたので、あわせてご覧ください。\n\nゴルフをされる方は、年明けの初打ち前に、移動で固まった腰や脚をしっかりケアしておくと安心です⛳\n強い痛みやしびれ、腫れが続くときは、整形外科などの医療機関へご相談くださいね。\n\n1年間、本当におつかれさまでした。\nご予約・ご相談はDMからお気軽にどうぞ📩\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #むくみ",
+  "theme": "こたつで丸まる身体と初打ち準備",
+  "caption": "こたつに入ったら、気づけば何時間も同じ姿勢…そんな夜になっていませんか？\n\n年末年始は、こたつやソファで背中を丸めたまま、テレビやスマホを見て過ごす時間がぐっと増えます。\n1日の大掃除や準備でがんばった身体には、うれしいひとときですよね。\n\nでも、丸まった姿勢が続くと、胸の前やお腹、股関節の前の筋膜がこわばりやすくなります。\nそのまま初打ちを迎えると「身体が回らない」「前傾がつらい」と感じる方も少なくありません。\n\nがんばるほどケアしたいのは、休み方のほうかもしれません。\n今夜からできるチェックと、寝る前のゆるケア、初打ちまでの過ごし方を画像にまとめました。あわせてご覧ください☀️\n\n長年のこわばりや、なかなか抜けない重さは、メディセルで筋膜にしっかりアプローチして整えるのもひとつの方法です。\n※強い痛みやしびれが続くときは、医療機関へご相談ください。\n\n来年も、軽い身体で気持ちよくラウンドを楽しみましょう⛳\nご予約・ご相談はDMからお気軽にどうぞ。\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #ゴルフケア",
   "cover": {
-    "lead": "帰省・移動おつかれさまです",
-    "headline": "長い移動で\n【固まった身体】\nそのままに？"
+    "lead": "年末年始のゴロ寝に注意",
+    "headline": "その姿勢、\n【初打ち】まで\n続けますか？"
   },
   "slides": [
     {
-      "title": "長時間移動のあと\n【こんなサイン】ありませんか",
+      "title": "こたつ姿勢の\n【こわばり】チェック",
       "numbered": false,
       "items": [
-        "立ち上がるとき、腰がすっと伸びにくい",
-        "足首やふくらはぎがむくんで重い",
-        "お尻が冷えて、こわばっている",
-        "首と肩が前に固まったように感じる",
-        "翌朝まで身体のだるさが残る"
+        "1時間以上、同じ姿勢で座り続けている",
+        "立ち上がるとき、腰が伸びにくい",
+        "胸を張ると、前側がつっぱる感じがする",
+        "首が前に出て、肩が上がりがち",
+        "脚の付け根が重く、歩き出しがぎこちない"
       ]
     },
     {
-      "title": "移動中にできる\n【小さな工夫】",
+      "title": "寝る前の\n【ゆるケア】3ステップ",
       "numbered": true,
       "items": [
-        "1時間に1度は立ち、休憩で少し歩く",
-        "座ったまま足首回しとかかと上げ",
-        "深く座り、骨盤を立てて背中を預ける",
-        "こまめに水分をとる",
-        "首は急に回さず、ゆっくり動かす"
+        "こたつから出て、ゆっくり立って背伸びする",
+        "両手を後ろで組み、胸の前をやさしく開く",
+        "片膝立ちで、脚の付け根の前を軽く伸ばす",
+        "深呼吸を3回。伸ばしすぎず気持ちよい範囲で"
       ]
     },
     {
-      "title": "着いた夜の\n【ひと工夫】",
+      "title": "初打ちまでの\n【過ごし方】",
       "numbered": false,
       "items": [
-        "ぬるめのお湯でゆっくり温まる",
-        "ふくらはぎを下から上へやさしくさする",
-        "疲れた夜は強く伸ばしすぎない",
-        "いつもより早めに休む",
-        "しびれや腫れが続くときは医療機関へ"
+        "30分に1度は立ち上がって動く",
+        "クッションで背中を支え、丸まりすぎない",
+        "湯船で温まり、冷えたままにしない",
+        "軽いウォーキングで身体を動かしておく",
+        "重さが残る部分は、早めにしっかりケアを"
       ]
     }
   ],
   "closing": {
-    "lead": "1年間おつかれさまでした",
-    "headline": "初打ちに向けて\n【ご相談】\nお待ちしてます"
+    "lead": "来年も楽しく回るために",
+    "headline": "身体のこと\n【DMで】\nご相談ください"
   },
-  "image_prompt": "Realistic watercolor illustration of a golf course at dusk after a round, long shadows stretching across the fairway in the warm setting sun, sky fading from soft sunset orange into deep calm blue, an 18th green pin flag in the distance, a well-used golf bag and a small travel duffel bag resting together near the edge, a worn golf glove, evoking a long day of travel and play coming to an end, calm and composed mood. Palette of bluish white and blue-gray with gentle warm sunset light accents, clean and sophisticated design appealing to both men and women. Keep the center bright, pale, and mostly empty for overlaying a headline; place sky, trees, grass, light, and objects toward the corners and left and right edges. No people, no faces, no body parts. No text, no letters, no numbers, no logos.",
+  "image_prompt": "Realistic watercolor painting of a golf course at dusk after a finished round. Warm low sunset light casting long shadows across the fairway, sky transitioning from soft orange glow to deep calm blue. An 18th green pin flag silhouetted at the far right edge, a well-used golf bag with a worn glove resting on it and slightly muddy golf shoes in the lower left corner, a few winter grasses and bare tree branches at the edges. Calm, composed, reflective mood evoking a day of effort and tired body, quiet end of year atmosphere. Palette of bluish white, blue-grey and navy with touches of warm sunset light, clean and gender-neutral design. The center of the image is bright, pale and mostly empty with generous negative space for overlaying a Japanese headline; motifs placed only in the corners and side edges. No people, no faces, no body parts. No text, no letters, no numbers, no logos.",
   "palette": "night",
   "images": [
-    "posts/20261229-night-1.jpg",
-    "posts/20261229-night-2.jpg",
-    "posts/20261229-night-3.jpg",
-    "posts/20261229-night-4.jpg",
-    "posts/20261229-night-5.jpg"
+    "posts/20261230-night-1.jpg",
+    "posts/20261230-night-2.jpg",
+    "posts/20261230-night-3.jpg",
+    "posts/20261230-night-4.jpg",
+    "posts/20261230-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "17982483180164689"
+  "published": false
 }
