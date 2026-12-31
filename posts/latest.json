@@ -1,59 +1,58 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "slot": "night",
-  "theme": "こたつで丸まる身体と初打ち準備",
-  "caption": "こたつに入ったら、気づけば何時間も同じ姿勢…そんな夜になっていませんか？\n\n年末年始は、こたつやソファで背中を丸めたまま、テレビやスマホを見て過ごす時間がぐっと増えます。\n1日の大掃除や準備でがんばった身体には、うれしいひとときですよね。\n\nでも、丸まった姿勢が続くと、胸の前やお腹、股関節の前の筋膜がこわばりやすくなります。\nそのまま初打ちを迎えると「身体が回らない」「前傾がつらい」と感じる方も少なくありません。\n\nがんばるほどケアしたいのは、休み方のほうかもしれません。\n今夜からできるチェックと、寝る前のゆるケア、初打ちまでの過ごし方を画像にまとめました。あわせてご覧ください☀️\n\n長年のこわばりや、なかなか抜けない重さは、メディセルで筋膜にしっかりアプローチして整えるのもひとつの方法です。\n※強い痛みやしびれが続くときは、医療機関へご相談ください。\n\n来年も、軽い身体で気持ちよくラウンドを楽しみましょう⛳\nご予約・ご相談はDMからお気軽にどうぞ。\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #ゴルフケア",
+  "theme": "大晦日、来年の身体の目標を立てる夜",
+  "caption": "来年のゴルフの目標、「スコア」だけになっていませんか？\n\n今日は大晦日。\n1年間、仕事にゴルフに家のことにと、本当におつかれさまでした☀️\n\n「後半になると腰が重くなった」\n「前より飛距離が落ちた気がする」\n「翌日まで疲れが残るようになった」\n\nそれは年齢のせいだけではなく、1年分のこわばりが筋膜にたまっているサインかもしれません。\n\nだからこそ、来年は「スコア」と一緒に「身体の目標」も立ててみませんか。\n「18ホール、腰を気にせず回りきる」\n「ラウンド翌日も元気に動ける」\nそんな目標が、スコアを支える土台になります⛳\n\n1年の振り返りチェック、目標の立て方、年越しの夜の過ごし方を画像にまとめました。あわせてご覧ください。\n\n母の介護を通して、痛みのつらさをそばで見てきた私だからこそ、来年もおひとりおひとりの痛みにしっかり向き合っていきます。\n※強い痛みやしびれが続く場合は、整形外科などの医療機関にご相談ください。\n\n今年もありがとうございました。\n新年のご予約・ご相談はDMからお気軽にどうぞ。\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #ゴルフケア",
   "cover": {
-    "lead": "年末年始のゴロ寝に注意",
-    "headline": "その姿勢、\n【初打ち】まで\n続けますか？"
+    "lead": "大晦日の夜に考えたいこと",
+    "headline": "来年の目標、\n【スコア】だけに\nしていませんか？"
   },
   "slides": [
     {
-      "title": "こたつ姿勢の\n【こわばり】チェック",
+      "title": "今年の身体を\n【振り返る】チェック",
       "numbered": false,
       "items": [
-        "1時間以上、同じ姿勢で座り続けている",
-        "立ち上がるとき、腰が伸びにくい",
-        "胸を張ると、前側がつっぱる感じがする",
-        "首が前に出て、肩が上がりがち",
-        "脚の付け根が重く、歩き出しがぎこちない"
+        "後半になると肩や腰が重くなった",
+        "前より飛距離が落ちたと感じた",
+        "翌日まで疲れが残る日が増えた",
+        "痛む場所をかばって打っていた",
+        "「もう年だから」とあきらめかけていた"
       ]
     },
     {
-      "title": "寝る前の\n【ゆるケア】3ステップ",
+      "title": "来年の【身体の目標】\nの立て方",
       "numbered": true,
       "items": [
-        "こたつから出て、ゆっくり立って背伸びする",
-        "両手を後ろで組み、胸の前をやさしく開く",
-        "片膝立ちで、脚の付け根の前を軽く伸ばす",
-        "深呼吸を3回。伸ばしすぎず気持ちよい範囲で"
+        "今年いちばん気になった不調を1つ選ぶ",
+        "「腰を気にせず18ホール」など言葉にする",
+        "ラウンド前後のケアを予定に入れておく",
+        "定期的に身体の状態を確かめる"
       ]
     },
     {
-      "title": "初打ちまでの\n【過ごし方】",
+      "title": "年越しの夜の\n【過ごし方】",
       "numbered": false,
       "items": [
-        "30分に1度は立ち上がって動く",
-        "クッションで背中を支え、丸まりすぎない",
-        "湯船で温まり、冷えたままにしない",
-        "軽いウォーキングで身体を動かしておく",
-        "重さが残る部分は、早めにしっかりケアを"
+        "お酒の合間にコップ1杯の水を",
+        "同じ姿勢で長時間座り続けない",
+        "ぬるめのお風呂で身体を温める",
+        "伸ばしすぎず、深呼吸でゆるめる",
+        "年が明けたら早めに休む"
       ]
     }
   ],
   "closing": {
-    "lead": "来年も楽しく回るために",
-    "headline": "身体のこと\n【DMで】\nご相談ください"
+    "lead": "今年もありがとうございました",
+    "headline": "来年も\n【身体の相談】は\nお気軽に"
   },
-  "image_prompt": "Realistic watercolor painting of a golf course at dusk after a finished round. Warm low sunset light casting long shadows across the fairway, sky transitioning from soft orange glow to deep calm blue. An 18th green pin flag silhouetted at the far right edge, a well-used golf bag with a worn glove resting on it and slightly muddy golf shoes in the lower left corner, a few winter grasses and bare tree branches at the edges. Calm, composed, reflective mood evoking a day of effort and tired body, quiet end of year atmosphere. Palette of bluish white, blue-grey and navy with touches of warm sunset light, clean and gender-neutral design. The center of the image is bright, pale and mostly empty with generous negative space for overlaying a Japanese headline; motifs placed only in the corners and side edges. No people, no faces, no body parts. No text, no letters, no numbers, no logos.",
+  "image_prompt": "Realistic watercolor illustration of a quiet golf course at dusk on New Year's Eve in winter. The sky transitions from a soft warm sunset glow near the horizon to deep calm blue above. Long shadows stretch across a frosty fairway, an 18th green pin flag stands far in the distance at the side edge. A well-used golf bag, a worn golf glove, and muddy golf shoes rest near the lower corner, evoking a full year of effort and reflection. Bare winter trees and evergreen shrubs placed at the left and right edges. Palette of bluish white, blue-gray and navy with gentle warm sunset light accents, clean and crisp, refined design appealing to both men and women. The center of the image is bright, pale and mostly empty with generous negative space for overlaying a headline later. No people, no faces, no body parts. No text, no letters, no numbers, no logos.",
   "palette": "night",
   "images": [
-    "posts/20261230-night-1.jpg",
-    "posts/20261230-night-2.jpg",
-    "posts/20261230-night-3.jpg",
-    "posts/20261230-night-4.jpg",
-    "posts/20261230-night-5.jpg"
+    "posts/20261231-night-1.jpg",
+    "posts/20261231-night-2.jpg",
+    "posts/20261231-night-3.jpg",
+    "posts/20261231-night-4.jpg",
+    "posts/20261231-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18122111161816916"
+  "published": false
 }
