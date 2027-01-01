@@ -1204,5 +1204,18 @@
       "posts/20261231-night-5.jpg"
     ],
     "media_id": "18035896004874434"
+  },
+  {
+    "date": "2027-01-01",
+    "slot": "night",
+    "theme": "元日の初詣、立ちっぱなしで冷えた脚",
+    "images": [
+      "posts/20270101-night-1.jpg",
+      "posts/20270101-night-2.jpg",
+      "posts/20270101-night-3.jpg",
+      "posts/20270101-night-4.jpg",
+      "posts/20270101-night-5.jpg"
+    ],
+    "media_id": "18142356082679847"
   }
 ]
