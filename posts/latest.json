@@ -1,59 +1,57 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "slot": "night",
-  "theme": "元日の初詣、立ちっぱなしで冷えた脚",
-  "caption": "初詣の行列、思った以上に身体が冷えていませんか？\n\n明けましておめでとうございます☀️\n元日の夜、今日1日おつかれさまでした。\n\n寒いなかでの長い行列、人混みでの小さな歩幅、参道の坂や石段。\n初詣は、実は身体にとってなかなかハードな時間です。\n\n寒さで肩がすくみ、じっと立ち続けることで、\n脚や腰まわりの筋膜はこわばりやすくなります。\n「なんだか脚が重い」「首や腰が張っている」と感じたら、\nそれは今日がんばった身体からのサインかもしれません。\n\n今夜は、ぬるめのお湯でゆっくり温めて、\n伸ばしすぎず、早めに休むのがおすすめです。\n今夜できるケアを画像にまとめましたので、あわせてご覧ください。\n\nゴルフをされる方は、初打ちに向けて\n年始の冷えとこわばりを持ち越さないことも大切です⛳\n\nなお、強い痛みやしびれ、腫れが続くときは、医療機関へご相談くださいね。\n\n今年も、おひとりおひとりの身体にしっかり向き合ってまいります。\nご予約・ご相談はDMからお気軽にどうぞ。\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #冷え",
+  "theme": "初打ち後の夜、寝正月明けの身体ケア",
+  "caption": "初打ち、思うように身体が回らなかった方はいませんか？\n\n新年最初のラウンド、本当にお疲れさまでした⛳\n「後半に脚が重くなった」「いつもより飛ばなかった」\nそんな悔しさを感じた方も多いかもしれません。\n\n年末年始は、座りっぱなしや移動、こたつ時間が続きがち。\n動かない時間が長いと筋膜がこわばり、\n捻転や踏ん張りにくさにつながることがあります。\n腕前のせいだけではなく、身体からのサインかもしれません。\n\n今夜はぬるめのお湯で温まり、水分をとって、\n伸ばしすぎずにやさしくケアしてあげてください。\n翌日に疲れを残さない工夫も、画像にまとめました。\nあわせてご覧ください。\n\nBody Care mocoでは、メディセルで筋膜にしっかりアプローチし、\n次のラウンドも動ける身体に整えるお手伝いをしています。\n強い痛みや腫れが続く場合は、まず医療機関へご相談くださいね。\n\n今年も、心も身体もゴルフも、もっと楽しく☀️\nご予約・ご相談はDMからお気軽にどうぞ。\n\n#BodyCaremoco #メディセル #筋膜リリース #成田市 #ゴルフケア",
   "cover": {
-    "lead": "元日の夜、おつかれさまです",
-    "headline": "初詣で\n【冷えた身体】\nそのままに？"
+    "lead": "初打ち、お疲れさまでした",
+    "headline": "【初打ち】の夜、\n身体が重く\nありませんか？"
   },
   "slides": [
     {
-      "title": "初詣のあと、\nこんなサインは？",
+      "title": "初打ち後に\n【出やすいサイン】",
       "numbered": false,
       "items": [
-        "長く立ち続けて、ふくらはぎがパンパン",
-        "寒さで肩がすくみ、首が重い",
-        "人混みで歩幅が小さくなり、腰が張る",
-        "参道の坂や石段で、膝まわりが重い",
-        "手足の冷えが、なかなか戻らない"
+        "後半、脚が重くて踏ん張れなかった",
+        "いつもより捻転が浅く、飛距離が出なかった",
+        "背中や腰がこわばり、前傾がきつかった",
+        "帰りの車で首や肩が固まってきた"
       ]
     },
     {
-      "title": "今夜の\n【温めケア】",
+      "title": "今夜の【お疲れケア】",
       "numbered": true,
       "items": [
-        "ぬるめの湯船で、肩までゆっくり温める",
-        "ふくらはぎを下から上へ、手のひらでさする",
-        "肩をすくめてストンと下ろす動きを数回",
-        "温かい飲み物で、内側からも温める",
-        "伸ばしすぎず、早めに布団に入る"
+        "ぬるめのお湯で、ゆっくり身体を温める",
+        "コップ1杯の水で水分を補う",
+        "深呼吸しながら胸と脇をゆるやかに伸ばす",
+        "痛いほど伸ばさず、心地よい範囲で止める",
+        "いつもより少し早めに布団に入る"
       ]
     },
     {
-      "title": "【初打ち】に向けて\n覚えておきたいこと",
+      "title": "翌日に【残さない】\nための工夫",
       "numbered": false,
       "items": [
-        "冷えとこわばりは、回りにくい身体のもとに",
-        "年始の疲れは、早めにケアして持ち越さない",
-        "強い痛み・しびれ・腫れは医療機関へ相談",
-        "メディセルで筋膜からしっかり整える選択も"
+        "翌朝は軽く歩いて、身体を目覚めさせる",
+        "正月の座りっぱなしは、1時間ごとに立つ",
+        "気になる場所と強さをメモしておく",
+        "強い痛みや腫れが続くときは医療機関へ"
       ]
     }
   ],
   "closing": {
-    "lead": "今年も身体に寄り添います",
-    "headline": "2027年も\n【お気軽に】\nご相談ください"
+    "lead": "今年こそ、あきらめないで",
+    "headline": "痛みのこと\n【DM】で気軽に\nご相談ください"
   },
-  "image_prompt": "Realistic watercolor painting of a quiet winter golf course at dusk on New Year's Day. Long shadows stretch across a frosty fairway under the low western sun, and the sky transitions from soft warm sunset orange near the horizon to deep calm blue above. An 18th green pin flag stands in the distance on the right edge, a well-used golf bag and a folded golf glove rest in the lower left corner, with bare winter trees and a few evergreen branches framing the left and right edges. Cool bluish white and blue-gray tones with gentle warm sunset light, clean, crisp, calm and composed atmosphere, appealing to both men and women, reflecting a day of effort and tired body. The center of the image is bright, soft, pale and mostly empty with plenty of negative space for a Japanese headline to be overlaid later; motifs are placed in the corners and edges. No people, no faces, no body parts. No text, no letters, no numbers, no logos.",
+  "image_prompt": "Realistic watercolor painting of a winter golf course at dusk after a New Year round. Long shadows stretching across the fairway in the low western sunlight, the sky fading from soft sunset gold to deep calm blue. An 18th green pin flag silhouetted at the far edge, a well-used golf bag, a worn golf glove, and muddy golf shoes resting near the lower corners, a few bare winter trees and evergreen plants along the left and right edges. Mood: reflective, composed, the quiet pride and tiredness after a full day of play. Color palette of bluish white, blue-gray and navy with warm touches of evening sunlight, clean and crisp, appealing to both men and women, not spa-like. Keep the center bright, pale, and mostly empty with generous negative space for overlaying a headline later; place motifs toward the corners and edges. No people, no faces, no body parts. No text, no letters, no numbers, no logos.",
   "palette": "night",
   "images": [
-    "posts/20270101-night-1.jpg",
-    "posts/20270101-night-2.jpg",
-    "posts/20270101-night-3.jpg",
-    "posts/20270101-night-4.jpg",
-    "posts/20270101-night-5.jpg"
+    "posts/20270102-night-1.jpg",
+    "posts/20270102-night-2.jpg",
+    "posts/20270102-night-3.jpg",
+    "posts/20270102-night-4.jpg",
+    "posts/20270102-night-5.jpg"
   ],
-  "published": true,
-  "media_id": "18142356082679847"
+  "published": false
 }
